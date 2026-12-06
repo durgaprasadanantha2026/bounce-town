@@ -1,0 +1,14 @@
+# Android build output and local settings
+build/
+.gradle/
+.idea/
+local.properties
+# Signing secrets: never commit
+keystore.properties
+*.jks
+*.keystore
+*.p12
+# Node
+node_modules/
+dist/
+.env
