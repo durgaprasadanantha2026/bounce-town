@@ -33,4 +33,3 @@ A 2D physics trick-shot arcade game. Aim the puck, launch it, and ring every bel
     psql "$DATABASE_URL" -f schema.sql
     npm run dev
 
-Never commit `.env` or any keystore file. The `.gitignore` already excludes them.
